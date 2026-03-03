@@ -1,0 +1,10 @@
+*{
+    font-family: "Poppins", sans-serif;
+}
+.font-bangla{
+    font-family: "Hind Siliguri", sans-serif;
+}
+.active{
+    background-color: rgb(30, 30, 129);
+    color:white;
+}

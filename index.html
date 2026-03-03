@@ -1,0 +1,178 @@
+<!doctype html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="assets/logo.png" type="image/x-icon">
+    <title>English-Janala</title>
+    <!-- DaisyUI and Tailwindcss -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- font awesome icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="navbar bg-base-100 shadow-sm">
+            <div class="navbar-start">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h8m-8 6h16" />
+                        </svg>
+                    </div>
+                    <ul tabindex="-1"
+                        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                        <li>
+                            <a href="" class=""><i class="fa-solid fa-circle-question"></i>FAQ</a>
+                        </li>
+                        <li>
+                            <a href="" class=""><i class="fa-solid fa-book-open"></i>Learn</a>
+                        </li>
+                        <li>
+                            <a href="" class=""><i class="fa-solid fa-right-from-bracket"></i>Logout</a>
+                        </li>
+                    </ul>
+                </div>
+                <a class="btn btn-ghost text-xl flex items-center gap-1">
+                    <span class="text-lg font-bold">English</span>
+                    <img src="./assets/logo.png" alt="English-Janala Logo">
+                    <span class="font-bangla">জানালা</span>
+                </a>
+            </div>
+            <div class="navbar-end hidden lg:flex">
+                <ul class="menu menu-horizontal px-1 space-x-3">
+                    <li>
+                        <a href="" class="btn btn-outline btn-primary"><i
+                                class="fa-solid fa-circle-question"></i>FAQ</a>
+                    </li>
+                    <li>
+                        <a href="" class="btn btn-outline btn-primary"><i class="fa-solid fa-book-open"></i>Learn</a>
+                    </li>
+                    <li>
+                        <a href="" class="btn btn-outline btn-primary"><i
+                                class="fa-solid fa-right-from-bracket"></i>Logout</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <section class="flex flex-col-reverse md:flex-row justify-between items-center py-5 w-11/12 mx-auto">
+        <div class="flex-1 text-center md:text-left space-y-5">
+            <h2 class="text-5xl font-bold"><span class="text-blue-400">English</span> is Easy!!</h2>
+            <p class="text-2xl font-bangla">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা <br>
+                আপনার দক্ষতা বাড়াতে চান, আমাদের
+                Interactive Lessons আপনাকে নিয়ে <br> যাবে অন্য একটি Level এ</p>
+            <div class="flex flex-col items-center md:items-start space-y-2">
+                <input type="text" name="" id="" placeholder="Enter Your Name" class="p-1 rounded">
+                <input type="password" name="" id="" placeholder="password" class="p-1 rounded">
+                <button class="btn btn-primary btn-outline">Get Started</button>
+            </div>
+        </div>
+        <div class="flex-1">
+            <img src="./assets/new-Photoroom.png" alt="hero-student">
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-4xl font-bold text-center mt-10 mb-10">
+            <span class="text-blue-400">Let's</span> Learn Vocabularies
+        </h2>
+        <div id="button" class="flex gap-5 flex-wrap items-center justify-center pb-10">
+        </div>
+    </section>
+
+    <!-- search btn -->
+    <div class="join flex justify-center items-center">
+        <div>
+            <label class="input validator join-item outline-none">
+                <input id="input-btn" class="" type="text" placeholder="search Vocabulary Now" required />
+            </label>
+        </div>
+        <button id="search-btn" class="btn btn-primary join-item">Search</button>
+    </div>
+
+    <!-- spiner -->
+    <section id="spiner" class="flex justify-center items-center hidden mb-20">
+        <span class="loading loading-spinner text-info"></span>
+        <span class="loading loading-spinner text-success"></span>
+        <span class="loading loading-spinner text-warning"></span>
+        <span class="loading loading-spinner text-error "></span>
+    </section>
+
+
+    <!-- word container -->
+    <section id="word-container"
+        class="w-11/12 mx-auto bg-gray-200 p-10 m-10 grid grid-cols-1 md:grid-cols-3 gap-5 rounded-xl space-y-3">
+        <div class="text-center col-span-full  mx-auto bg-blue-200 rounded-lg p-10 mb-10 space-y-4 ">
+            <p class="text-lg text-gray-600 font-bangla">আপনি এখনো কোন Lesson Select করেন নি</p>
+            <h2 class="text-4xl font-bold font-bangla">একটি Lesson Select করুন।</h2>
+        </div>
+    </section>
+
+    <!-- Open the modal using ID.showModal() method -->
+    <dialog id="word_details" class="modal modal-bottom sm:modal-middle">
+        <div class="modal-box">
+            <div id="detail-container">
+
+            </div>
+            <div class="modal-action">
+                <form method="dialog">
+                    <!-- if there is a button in form, it will close the modal -->
+                    <button class="btn">Close</button>
+                </form>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="./script/script.js"></script>
+</body>
+<!-- footer -->
+<footer class="footer sm:footer-horizontal bg-neutral text-neutral-content p-10">
+    <aside class="flex">
+        <svg width="80" height="80" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd"
+            clip-rule="evenodd" class="fill-current text-blue-700">
+            <path
+                d="M22.672 15.226l-2.432.811.841 2.515c.33 1.019-.209 2.127-1.23 2.456-1.15.325-2.148-.321-2.463-1.226l-.84-2.518-5.013 1.677.84 2.517c.391 1.203-.434 2.542-1.831 2.542-.88 0-1.601-.564-1.86-1.314l-.842-2.516-2.431.809c-1.135.328-2.145-.317-2.463-1.229-.329-1.018.211-2.127 1.231-2.456l2.432-.809-1.621-4.823-2.432.808c-1.355.384-2.558-.59-2.558-1.839 0-.817.509-1.582 1.327-1.846l2.433-.809-.842-2.515c-.33-1.02.211-2.129 1.232-2.458 1.02-.329 2.13.209 2.461 1.229l.842 2.515 5.011-1.677-.839-2.517c-.403-1.238.484-2.553 1.843-2.553.819 0 1.585.509 1.85 1.326l.841 2.517 2.431-.81c1.02-.33 2.131.211 2.461 1.229.332 1.018-.21 2.126-1.23 2.456l-2.433.809 1.622 4.823 2.433-.809c1.242-.401 2.557.484 2.557 1.838 0 .819-.51 1.583-1.328 1.847m-8.992-6.428l-5.01 1.675 1.619 4.828 5.011-1.674-1.62-4.829z">
+            </path>
+        </svg>
+        <div class="text-center space-y-5">
+            <a class="btn btn-ghost text-2xl flex items-center gap-1 font-bangla">
+                <span class="text-2xl font-bold">English</span>
+                <img src="./assets/logo.png" alt="English-Janala Logo">
+                <span class="font-bangla">জানালা</span>
+            </a>
+            <p class="font-bangla text-2xl">ইংরেজি শিখুন সহজে</p>
+            <p>Develop by &copy; <span class="text-blue-500">shanto dev sharma</span></p>
+        </div>
+    </aside>
+
+    <nav>
+        <h6 class="footer-title text-4xl">Social</h6>
+        <div class="grid grid-flow-col gap-4">
+            <a href=""><i class="fa-brands fa-facebook text-2xl"></i></a>
+            <a href=""><i class="fa-brands fa-youtube text-2xl pointer"></i></a>
+            <a href=""><i class="fa-brands fa-instagram text-2xl pointer"></i></a>
+            <a href=""><i class="fa-brands fa-github text-2xl pointer"></i></a>
+
+        </div>
+    </nav>
+</footer>
+
+</html>
